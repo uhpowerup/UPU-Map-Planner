@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>UPU Map Planner V1.0</title><link rel="stylesheet" href="/assets/style.css"></head>
+<body>
+<header class="toolbar"><button id="plus" class="symbol" aria-label="Open menu" title="Open menu">＋</button><button id="projectName" class="tab">Untitled project</button><button id="notesTab" class="tab">Notes Page</button><h1>UHPOWERUP's Map Planner <small>V1.0</small></h1><button id="settings" class="symbol" aria-label="Settings" title="Settings">⚙︎</button></header>
+<main id="mapPage">
+<div id="map" tabindex="0" aria-label="Offline map. Drag to pan or scroll to zoom.">
+ <canvas id="tiles"></canvas><div id="bendHandles" aria-hidden="true"></div><div id="markers"></div>
+ <div id="mapStatus" role="status" hidden></div><div id="empty"><h2>No offline map selected</h2><p>Choose a raster or vector MBTiles file, or upload a map image.</p><button data-action="settings">Map settings</button><button data-action="screenshot">Upload Map image</button></div>
+ <div id="mapControls"><button id="zoomIn" title="Zoom in">+</button><button id="zoomOut" title="Zoom out">−</button><button id="fit" title="Fit map">⌂</button><button id="fullscreen" title="Full screen">⛶</button></div>
+ <div id="editControls"><button id="undo" title="Undo">↶</button><button id="redo" title="Redo">↷</button><button id="search" title="Go to coordinates">⌖</button><button id="routeSettings" title="Waypoint line options">Waypoints</button><button id="bendToggle" title="Edit waypoint line bends" aria-pressed="false">Bend lines</button></div>
+ <div id="bendHelp" role="status" hidden>Drag a line to bend it. Click a bend to remove it.</div><div id="routePanel" hidden></div><div id="mapNotes" hidden></div>
+ <div id="scale"></div><div id="attribution"></div><div id="coords"></div>
+ <div id="markerMenu" hidden></div><div id="bendMenu" hidden><strong>Line bend</strong><div class="actions"><button id="deleteBend">Delete bend</button><button id="closeBend">Close</button></div></div>
+</div>
+<div id="placement" hidden><span></span><button id="cancelPlacement">Cancel</button></div>
+</main>
+<section id="notesPage" hidden><div class="notesHeader"><h2>Project Notes</h2><button id="backMap">Back to map</button></div><div id="noteTools"><button data-format="formatBlock" data-value="h2">Heading</button><button data-format="formatBlock" data-value="p">Paragraph</button><button data-format="bold"><b>B</b></button><button data-format="italic"><i>I</i></button><button data-format="underline"><u>U</u></button><button data-format="insertUnorderedList">• List</button><button data-format="insertOrderedList">1. List</button><button id="noteImage">Add image</button></div><article id="richNotes" contenteditable="true" aria-label="Project notes" spellcheck="true"></article></section>
+<aside id="addMenu" class="drawer left" hidden><button class="close" data-close="addMenu" aria-label="Close menu">×</button><h2>Menu</h2><button data-action="name">Project Name</button><button data-action="waypoint">Add Waypoint</button><button data-action="pin">Add Map Pin</button><button data-action="poi">Add POI</button><button data-action="mapnote">Add Map Notes</button><button data-action="notes">Add Notes (separate page)</button><hr><button data-action="save">Save</button><button data-action="new">New Project</button><button data-action="print">Print</button></aside>
+<aside id="settingsMenu" class="drawer right" hidden><button class="close" data-close="settingsMenu" aria-label="Close settings">×</button><h2>Settings</h2><button data-action="open">Open Project</button><button data-action="mapconfig">Select Offline Map File</button><button data-action="pinconfig">Select Custom Pins Folder</button><button data-action="screenshot">Upload Map image</button><button data-action="calibrate">Calibrate Map image</button><button data-action="route">Waypoint Line Options</button><button data-action="print">Print Options</button><footer>App by UHPOWERUP<br><span>UHPOWERUP (2E0UMR) · uhpowerup.com</span></footer></aside>
+<dialog id="dialog"><form id="dialogForm"><button type="button" class="dialogClose" aria-label="Close">×</button><h2 id="dialogTitle"></h2><div id="dialogContent"></div><div class="dialogActions"><button type="button" class="cancel">Cancel</button><button type="submit" id="dialogOK">OK</button></div></form></dialog>
+<div id="toast" role="status" hidden></div>
+<input type="file" id="screenshotInput" accept="image/png,image/jpeg,image/webp" hidden><input type="file" id="noteImageInput" accept="image/png,image/jpeg,image/webp" hidden>
+<script src="/assets/vector.js"></script><script src="/assets/app.js"></script></body></html>
