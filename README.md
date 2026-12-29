@@ -184,7 +184,7 @@ Maps, notes, settings and saved projects are stored locally. An internet connect
 
 ## Map pin gallery
 
-The optional complete map pin pack includes 59 transparent PNG icons designed for UPU Map Planner. Extract the pack into the application folder and include its `Map Pins/` folder in the GitHub repository alongside this README to display the gallery.
+The optional complete map pin pack includes 59 transparent PNG icons designed for UPU Map Planner. Extract the pack into the application folder and include its `Map Pins/` folder inside the `UPU Map Planner V1.0/` application folder in the GitHub repository to display the gallery.
 
 The pins are custom planning pictograms, not certified ISO 7010 safety signage or official APRS icons. Some pictograms use Lucide and incorporated Feather icons; retain the supplied `LUCIDE_LICENSE.txt` when redistributing the pack.
 
@@ -192,49 +192,49 @@ The pins are custom planning pictograms, not certified ISO 7010 safety signage o
 
 | | | | |
 | :---: | :---: | :---: | :---: |
-| <img src="Map%20Pins/Portable_Ham_Radio.png" width="64" alt="Portable Ham Radio"><br>Portable Ham Radio | <img src="Map%20Pins/Static_Ham_Radio.png" width="64" alt="Static Ham Radio"><br>Static Ham Radio | <img src="Map%20Pins/Mobile_Radio_Station.png" width="64" alt="Mobile Radio Station"><br>Mobile Radio Station | <img src="Map%20Pins/Control_Station.png" width="64" alt="Control Station"><br>Control Station |
-| <img src="Map%20Pins/Amateur_Radio_Club.png" width="64" alt="Amateur Radio Club"><br>Amateur Radio Club | <img src="Map%20Pins/Field_Day_Station.png" width="64" alt="Field Day Station"><br>Field Day Station | <img src="Map%20Pins/Antenna_Location.png" width="64" alt="Antenna Location"><br>Antenna Location | <img src="Map%20Pins/Radio_Repeater.png" width="64" alt="Radio Repeater"><br>Radio Repeater |
-| <img src="Map%20Pins/APRS_Digipeater.png" width="64" alt="APRS Digipeater"><br>APRS Digipeater | <img src="Map%20Pins/APRS_iGate.png" width="64" alt="APRS iGate"><br>APRS iGate | <img src="Map%20Pins/MeshCore_Meshtastic_Node.png" width="64" alt="MeshCore / Meshtastic node"><br>MeshCore / Meshtastic node | <img src="Map%20Pins/Radio_Direction_Finding.png" width="64" alt="Radio Direction Finding"><br>Radio Direction Finding |
-| <img src="Map%20Pins/Satellite_Ground_Station.png" width="64" alt="Satellite Ground Station"><br>Satellite Ground Station | <img src="Map%20Pins/Shortwave_Listening_Station.png" width="64" alt="Shortwave Listening Station"><br>Shortwave Listening Station | <img src="Map%20Pins/POTA_Activation.png" width="64" alt="POTA Activation"><br>POTA Activation | <img src="Map%20Pins/SOTA_Activation.png" width="64" alt="SOTA Activation"><br>SOTA Activation |
-| <img src="Map%20Pins/Weather_Station.png" width="64" alt="Weather Station"><br>Weather Station |  |  |  |
+| <img src="./UPU%20Map%20Planner%20V1.0/Map%20Pins/Portable_Ham_Radio.png" width="64" alt="Portable Ham Radio"><br>Portable Ham Radio | <img src="./UPU%20Map%20Planner%20V1.0/Map%20Pins/Static_Ham_Radio.png" width="64" alt="Static Ham Radio"><br>Static Ham Radio | <img src="./UPU%20Map%20Planner%20V1.0/Map%20Pins/Mobile_Radio_Station.png" width="64" alt="Mobile Radio Station"><br>Mobile Radio Station | <img src="./UPU%20Map%20Planner%20V1.0/Map%20Pins/Control Station.png" width="64" alt="Control Station"><br>Control Station |
+| <img src="./UPU%20Map%20Planner%20V1.0/Map%20Pins/Amateur_Radio_Club.png" width="64" alt="Amateur Radio Club"><br>Amateur Radio Club | <img src="./UPU%20Map%20Planner%20V1.0/Map%20Pins/Field_Day_Station.png" width="64" alt="Field Day Station"><br>Field Day Station | <img src="./UPU%20Map%20Planner%20V1.0/Map%20Pins/Antenna_Location.png" width="64" alt="Antenna Location"><br>Antenna Location | <img src="./UPU%20Map%20Planner%20V1.0/Map%20Pins/Radio_Repeater.png" width="64" alt="Radio Repeater"><br>Radio Repeater |
+| <img src="./UPU%20Map%20Planner%20V1.0/Map%20Pins/APRS_Digipeater.png" width="64" alt="APRS Digipeater"><br>APRS Digipeater | <img src="./UPU%20Map%20Planner%20V1.0/Map%20Pins/APRS_iGate.png" width="64" alt="APRS iGate"><br>APRS iGate | <img src="./UPU%20Map%20Planner%20V1.0/Map%20Pins/MeshCore_Meshtastic_Node.png" width="64" alt="MeshCore / Meshtastic node"><br>MeshCore / Meshtastic node | <img src="./UPU%20Map%20Planner%20V1.0/Map%20Pins/Radio_Direction_Finding.png" width="64" alt="Radio Direction Finding"><br>Radio Direction Finding |
+| <img src="./UPU%20Map%20Planner%20V1.0/Map%20Pins/Satellite_Ground_Station.png" width="64" alt="Satellite Ground Station"><br>Satellite Ground Station | <img src="./UPU%20Map%20Planner%20V1.0/Map%20Pins/Shortwave_Listening_Station.png" width="64" alt="Shortwave Listening Station"><br>Shortwave Listening Station | <img src="./UPU%20Map%20Planner%20V1.0/Map%20Pins/POTA_Activation.png" width="64" alt="POTA Activation"><br>POTA Activation | <img src="./UPU%20Map%20Planner%20V1.0/Map%20Pins/SOTA_Activation.png" width="64" alt="SOTA Activation"><br>SOTA Activation |
+| <img src="./UPU%20Map%20Planner%20V1.0/Map%20Pins/Weather_Station.png" width="64" alt="Weather Station"><br>Weather Station |  |  |  |
 
 ### Access, facilities and transport
 
 | | | | |
 | :---: | :---: | :---: | :---: |
-| <img src="Map%20Pins/Entrance.png" width="64" alt="Entrance"><br>Entrance | <img src="Map%20Pins/Exit.png" width="64" alt="Exit"><br>Exit | <img src="Map%20Pins/Parking.png" width="64" alt="Parking"><br>Parking | <img src="Map%20Pins/Vehicle.png" width="64" alt="Vehicle"><br>Vehicle |
-| <img src="Map%20Pins/Information_Point.png" width="64" alt="Information Point"><br>Information Point | <img src="Map%20Pins/Shelter.png" width="64" alt="Shelter"><br>Shelter | <img src="Map%20Pins/Power_Supply.png" width="64" alt="Power Supply"><br>Power Supply | <img src="Map%20Pins/Power_Socket.png" width="64" alt="Power Socket"><br>Power Socket |
-| <img src="Map%20Pins/Mobile_Charging_Point.png" width="64" alt="Mobile Charging Point"><br>Mobile Charging Point |  |  |  |
+| <img src="./UPU%20Map%20Planner%20V1.0/Map%20Pins/Entrance.png" width="64" alt="Entrance"><br>Entrance | <img src="./UPU%20Map%20Planner%20V1.0/Map%20Pins/Exit.png" width="64" alt="Exit"><br>Exit | <img src="./UPU%20Map%20Planner%20V1.0/Map%20Pins/Parking.png" width="64" alt="Parking"><br>Parking | <img src="./UPU%20Map%20Planner%20V1.0/Map%20Pins/Vehicle.png" width="64" alt="Vehicle"><br>Vehicle |
+| <img src="./UPU%20Map%20Planner%20V1.0/Map%20Pins/Information_Point.png" width="64" alt="Information Point"><br>Information Point | <img src="./UPU%20Map%20Planner%20V1.0/Map%20Pins/Shelter.png" width="64" alt="Shelter"><br>Shelter | <img src="./UPU%20Map%20Planner%20V1.0/Map%20Pins/Power_Supply.png" width="64" alt="Power Supply"><br>Power Supply | <img src="./UPU%20Map%20Planner%20V1.0/Map%20Pins/Power_Socket.png" width="64" alt="Power Socket"><br>Power Socket |
+| <img src="./UPU%20Map%20Planner%20V1.0/Map%20Pins/Mobile_Charging_Point.png" width="64" alt="Mobile Charging Point"><br>Mobile Charging Point |  |  |  |
 
 ### First aid and emergency facilities
 
 | | | | |
 | :---: | :---: | :---: | :---: |
-| <img src="Map%20Pins/First_Aid.png" width="64" alt="First Aid"><br>First Aid | <img src="Map%20Pins/AED_Defibrillator.png" width="64" alt="AED / Defibrillator"><br>AED / Defibrillator | <img src="Map%20Pins/Assembly_Point.png" width="64" alt="Assembly Point"><br>Assembly Point | <img src="Map%20Pins/Emergency_Exit.png" width="64" alt="Emergency Exit"><br>Emergency Exit |
-| <img src="Map%20Pins/Emergency_Telephone.png" width="64" alt="Emergency Telephone"><br>Emergency Telephone | <img src="Map%20Pins/Emergency_Eyewash.png" width="64" alt="Emergency Eyewash"><br>Emergency Eyewash | <img src="Map%20Pins/Emergency_Shower.png" width="64" alt="Emergency Shower"><br>Emergency Shower | <img src="Map%20Pins/Emergency_Stretcher.png" width="64" alt="Emergency Stretcher"><br>Emergency Stretcher |
-| <img src="Map%20Pins/Refuge_Point.png" width="64" alt="Refuge Point"><br>Refuge Point | <img src="Map%20Pins/Lifebuoy.png" width="64" alt="Lifebuoy"><br>Lifebuoy |  |  |
+| <img src="./UPU%20Map%20Planner%20V1.0/Map%20Pins/First Aid.png" width="64" alt="First Aid"><br>First Aid | <img src="./UPU%20Map%20Planner%20V1.0/Map%20Pins/AED_Defibrillator.png" width="64" alt="AED / Defibrillator"><br>AED / Defibrillator | <img src="./UPU%20Map%20Planner%20V1.0/Map%20Pins/Assembly_Point.png" width="64" alt="Assembly Point"><br>Assembly Point | <img src="./UPU%20Map%20Planner%20V1.0/Map%20Pins/Emergency_Exit.png" width="64" alt="Emergency Exit"><br>Emergency Exit |
+| <img src="./UPU%20Map%20Planner%20V1.0/Map%20Pins/Emergency_Telephone.png" width="64" alt="Emergency Telephone"><br>Emergency Telephone | <img src="./UPU%20Map%20Planner%20V1.0/Map%20Pins/Emergency_Eyewash.png" width="64" alt="Emergency Eyewash"><br>Emergency Eyewash | <img src="./UPU%20Map%20Planner%20V1.0/Map%20Pins/Emergency_Shower.png" width="64" alt="Emergency Shower"><br>Emergency Shower | <img src="./UPU%20Map%20Planner%20V1.0/Map%20Pins/Emergency_Stretcher.png" width="64" alt="Emergency Stretcher"><br>Emergency Stretcher |
+| <img src="./UPU%20Map%20Planner%20V1.0/Map%20Pins/Refuge_Point.png" width="64" alt="Refuge Point"><br>Refuge Point | <img src="./UPU%20Map%20Planner%20V1.0/Map%20Pins/Lifebuoy.png" width="64" alt="Lifebuoy"><br>Lifebuoy |  |  |
 
 ### Fire safety and prohibitions
 
 | | | | |
 | :---: | :---: | :---: | :---: |
-| <img src="Map%20Pins/Fire_Extinguisher.png" width="64" alt="Fire Extinguisher"><br>Fire Extinguisher | <img src="Map%20Pins/Fire_Alarm.png" width="64" alt="Fire Alarm"><br>Fire Alarm | <img src="Map%20Pins/Fire_Blanket.png" width="64" alt="Fire Blanket"><br>Fire Blanket | <img src="Map%20Pins/Fire_Hose_Reel.png" width="64" alt="Fire Hose Reel"><br>Fire Hose Reel |
-| <img src="Map%20Pins/Fire_Emergency_Telephone.png" width="64" alt="Fire Emergency Telephone"><br>Fire Emergency Telephone | <img src="Map%20Pins/No_Entry.png" width="64" alt="No Entry"><br>No Entry | <img src="Map%20Pins/No_Smoking.png" width="64" alt="No Smoking"><br>No Smoking |  |
+| <img src="./UPU%20Map%20Planner%20V1.0/Map%20Pins/Fire_Extinguisher.png" width="64" alt="Fire Extinguisher"><br>Fire Extinguisher | <img src="./UPU%20Map%20Planner%20V1.0/Map%20Pins/Fire_Alarm.png" width="64" alt="Fire Alarm"><br>Fire Alarm | <img src="./UPU%20Map%20Planner%20V1.0/Map%20Pins/Fire_Blanket.png" width="64" alt="Fire Blanket"><br>Fire Blanket | <img src="./UPU%20Map%20Planner%20V1.0/Map%20Pins/Fire_Hose_Reel.png" width="64" alt="Fire Hose Reel"><br>Fire Hose Reel |
+| <img src="./UPU%20Map%20Planner%20V1.0/Map%20Pins/Fire_Emergency_Telephone.png" width="64" alt="Fire Emergency Telephone"><br>Fire Emergency Telephone | <img src="./UPU%20Map%20Planner%20V1.0/Map%20Pins/No_Entry.png" width="64" alt="No Entry"><br>No Entry | <img src="./UPU%20Map%20Planner%20V1.0/Map%20Pins/No_Smoking.png" width="64" alt="No Smoking"><br>No Smoking |  |
 
 ### Hazards
 
 | | | | |
 | :---: | :---: | :---: | :---: |
-| <img src="Map%20Pins/Hazard.png" width="64" alt="Hazard"><br>Hazard | <img src="Map%20Pins/Electrical_Hazard.png" width="64" alt="Electrical Hazard"><br>Electrical Hazard | <img src="Map%20Pins/Biological_Hazard.png" width="64" alt="Biological Hazard"><br>Biological Hazard | <img src="Map%20Pins/Flammable_Materials.png" width="64" alt="Flammable Materials"><br>Flammable Materials |
-| <img src="Map%20Pins/Hot_Surface.png" width="64" alt="Hot Surface"><br>Hot Surface | <img src="Map%20Pins/RF_Radiation_Hazard.png" width="64" alt="RF radiation hazard"><br>RF radiation hazard | <img src="Map%20Pins/Radiation_Hazard.png" width="64" alt="Radiation Hazard"><br>Radiation Hazard | <img src="Map%20Pins/Strong_Magnetic_Field.png" width="64" alt="Strong Magnetic Field"><br>Strong Magnetic Field |
-| <img src="Map%20Pins/Toxic_Materials.png" width="64" alt="Toxic Materials"><br>Toxic Materials | <img src="Map%20Pins/Trip_Hazard.png" width="64" alt="Trip Hazard"><br>Trip Hazard |  |  |
+| <img src="./UPU%20Map%20Planner%20V1.0/Map%20Pins/Hazard.png" width="64" alt="Hazard"><br>Hazard | <img src="./UPU%20Map%20Planner%20V1.0/Map%20Pins/Electrical_Hazard.png" width="64" alt="Electrical Hazard"><br>Electrical Hazard | <img src="./UPU%20Map%20Planner%20V1.0/Map%20Pins/Biological_Hazard.png" width="64" alt="Biological Hazard"><br>Biological Hazard | <img src="./UPU%20Map%20Planner%20V1.0/Map%20Pins/Flammable_Materials.png" width="64" alt="Flammable Materials"><br>Flammable Materials |
+| <img src="./UPU%20Map%20Planner%20V1.0/Map%20Pins/Hot_Surface.png" width="64" alt="Hot Surface"><br>Hot Surface | <img src="./UPU%20Map%20Planner%20V1.0/Map%20Pins/RF_Radiation_Hazard.png" width="64" alt="RF radiation hazard"><br>RF radiation hazard | <img src="./UPU%20Map%20Planner%20V1.0/Map%20Pins/Radiation_Hazard.png" width="64" alt="Radiation Hazard"><br>Radiation Hazard | <img src="./UPU%20Map%20Planner%20V1.0/Map%20Pins/Strong_Magnetic_Field.png" width="64" alt="Strong Magnetic Field"><br>Strong Magnetic Field |
+| <img src="./UPU%20Map%20Planner%20V1.0/Map%20Pins/Toxic_Materials.png" width="64" alt="Toxic Materials"><br>Toxic Materials | <img src="./UPU%20Map%20Planner%20V1.0/Map%20Pins/Trip_Hazard.png" width="64" alt="Trip Hazard"><br>Trip Hazard |  |  |
 
 ### Personal protective equipment
 
 | | | | |
 | :---: | :---: | :---: | :---: |
-| <img src="Map%20Pins/Eye_Protection.png" width="64" alt="Eye Protection"><br>Eye Protection | <img src="Map%20Pins/Hearing_Protection.png" width="64" alt="Hearing Protection"><br>Hearing Protection | <img src="Map%20Pins/High_Visibility_Clothing.png" width="64" alt="High Visibility Clothing"><br>High Visibility Clothing | <img src="Map%20Pins/Protective_Gloves.png" width="64" alt="Protective Gloves"><br>Protective Gloves |
-| <img src="Map%20Pins/Safety_Footwear.png" width="64" alt="Safety Footwear"><br>Safety Footwear | <img src="Map%20Pins/Safety_Helmet.png" width="64" alt="Safety Helmet"><br>Safety Helmet |  |  |
+| <img src="./UPU%20Map%20Planner%20V1.0/Map%20Pins/Eye_Protection.png" width="64" alt="Eye Protection"><br>Eye Protection | <img src="./UPU%20Map%20Planner%20V1.0/Map%20Pins/Hearing_Protection.png" width="64" alt="Hearing Protection"><br>Hearing Protection | <img src="./UPU%20Map%20Planner%20V1.0/Map%20Pins/High_Visibility_Clothing.png" width="64" alt="High Visibility Clothing"><br>High Visibility Clothing | <img src="./UPU%20Map%20Planner%20V1.0/Map%20Pins/Protective_Gloves.png" width="64" alt="Protective Gloves"><br>Protective Gloves |
+| <img src="./UPU%20Map%20Planner%20V1.0/Map%20Pins/Safety_Footwear.png" width="64" alt="Safety Footwear"><br>Safety Footwear | <img src="./UPU%20Map%20Planner%20V1.0/Map%20Pins/Safety_Helmet.png" width="64" alt="Safety Helmet"><br>Safety Helmet |  |  |
 
 ## Map attribution and third-party assets
 
@@ -250,10 +250,6 @@ UPU Map Planner is intended for general planning and demonstration purposes. It 
 
 **App by UHPOWERUP**
 
-Developed by UHPOWERUP (2E0UMR)
-
 - Website: [uhpowerup.com](https://uhpowerup.com/)
-- Amateur radio: [2e0umr.me](https://2e0umr.me/)
-- Social media: @uhpowerup
 
 **Version: V1.0**
